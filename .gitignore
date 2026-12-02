@@ -1,0 +1,6 @@
+/target
+*.exe
+*.log
+*.deb
+.env
+.env.*.local
